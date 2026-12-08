@@ -132,7 +132,9 @@ An educational website containing different programming courses and practical ex
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=you-shahriar&theme=tokyo-night&hide_border=true" />
+  <a href="https://github.com/you-shahriar">
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=you-shahriar&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+  </a>
 </p>
 
 ---
